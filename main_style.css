@@ -1,0 +1,65 @@
+/* Style the header section */
+.header {
+    background-image: url('main1.jpg'); /* Replace 'your-image.jpg' with the URL or path to your image */
+    
+    background-size:  cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: black;
+    font-family: 'Gill Sans MT'; /* Use the Google Font you loaded */
+}
+
+/* Style the navigation links as buttons */
+.nav-links ul li a {
+    text-decoration: none;
+    color: #0b0a0a;
+    font-weight: bold;
+    text-transform: uppercase;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #b8fdff;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+
+}
+
+.nav-links ul li a:hover {
+    background-color: #333;
+}
+
+/* Style the text box */
+.text-box {
+    background: lightcyan; /* Add a semi-transparent background to the text box */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Style the h1 heading */
+.text-box h1 {
+    font-size: 2.5rem;
+}
+
+/* Style the buttons inside the text box */
+.text-box button {
+    display: inline-block;
+    font-family: 'Gill Sans MT';
+    padding: 10px 20px;
+    background-color: rgb(54,239,165); /* Use a different color for the buttons */
+    color: black;
+    text-decoration: none;
+    border: none;
+    font-size: larger;
+    border-radius: 10px;
+    margin: 10px 0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.text-box button:hover {
+    background-color: #0056b3 ; /* Change the background color on hover */
+}
+

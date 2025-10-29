@@ -1,0 +1,65 @@
+ <!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Details</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="order.css">
+</head>
+<body>
+    
+    <div class="wrapper">
+        <div class="title">ORDER DETAILS</div>
+        <!-- connect to p_form.php file -->
+
+        <form action="order.php" method="POST">
+            <div class="user-details">
+
+                <div class="input-box">
+                    <span class ="details"><label for="drug_id">DRUG ID</label></span>
+                    <input type="int(15)" class="form-control" id="drug_id" placeholder="Enter Drug Id" name="drug_id" required/>
+                </div>
+
+
+
+                <div class="input-box">
+                    <span class="details"><label for="order_id">ORDER ID</label></span>
+                    <input type="int(15)" class="form-control" id="order_id" placeholder="Enter Order Id" name="order_id" required />
+                </div>
+
+
+                
+
+
+                <div class="input-box">
+                    <span class="details"><label for="order_date">ORDER DATE</label></span>
+                    <input type="date" class="form-control" id="order_date" placeholder="Enter Order Date" name="order_date" required/>
+                </div>
+
+
+                <div class="input-box">
+                    <span class="details"><label for="supplier_id">SUPPLIER ID</label></span>
+                    <input type="int(15)" class="form-control" id="supplier_id" placeholder="Enter Supplier Id" name="supplier_id" required/>
+                </div>
+
+
+                <div class="input-box">
+                    <span class="details"><label for="delivery_date">DELIVERY DATE</label></span>
+                    <input type="date" class="form-control" id="delivery_date" placeholder="Enter Delivery Date" name="delivery_date" required/>
+                </div>
+
+            </div>
+            <div class="button">
+                <input type="submit" value="SUBMIT">
+            </div>
+
+            
+            
+        </form>
+        
+            
+    </div>
+</body>
+</html>
+ 

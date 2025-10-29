@@ -1,0 +1,98 @@
+ /* Reset some default styles for better consistency */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans MT';
+    background-color: lightcyan;
+}
+
+/* Style the table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: rgb(199, 229, 229);
+}
+
+table, th, td {
+    border: 1px solid #c6bfbf;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color:rgb(54,239,165) ;
+    color: black;
+}
+
+/* Style the navigation links */
+.nav-links ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    display: inline;
+    margin-right: 10px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #3498db;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: gray;
+}
+
+/* Style the back button */
+.nav-links a.back {
+    background-color: #e74c3c;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+.nav-links a.back:hover {
+    background-color: #c0392b;
+}
+
+/* Add a container for the table */
+.table-container {
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Style alternate rows for better readability */
+table tr:nth-child(even) {
+    background-color: #ebe2e2;
+}
+
+/* Add some spacing around the table */
+.table-container table {
+    margin-top: 20px;
+}
+
+/* Style the page title */
+h1 {
+    text-align: center;
+    color: #3498db;
+}
+
+/* Style the links in the table */
+table a {
+    text-decoration: none;
+    color: #3498db;
+}
+
+table a:hover {
+    color: #e74c3c;
+}

@@ -1,0 +1,64 @@
+/* Reset some default styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans MT';
+    background-color: #f0f0f0;
+    padding: 10em;
+  }
+  
+  /* Style the form container */
+  form {
+    background-color:lightcyan;
+    width: 300px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+  }
+  
+  /* Style the form title */
+  h1 {
+    font-size: 24px;
+    color: #333;
+  }
+  
+  /* Style form labels and inputs */
+  label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  
+  input[type="text"],
+  input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 5px -10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  /* Style the login hyperlink */
+  a {
+    display: block;
+    text-decoration: none;
+    background-color:rgb(54, 239, 165);
+    color: #0a0303;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+  }
+  
+  a:hover {
+    background-color: #0056b3;
+  }
+  
+  body {
+    background-image: url('p2.png'); /* Replace 'your-image.jpg' with the URL or path to your image */
+    background-attachment: fixed;
+    background-size: cover; /* You can use 'cover', 'contain', or specific dimensions to control the image size */
+    /* Other background properties like background-repeat, background-position, etc. can be added as needed */
+  }

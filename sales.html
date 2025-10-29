@@ -1,0 +1,64 @@
+ <!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <title>SALES </title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="sales.css">
+</head>
+<body>
+    
+    <div class="wrapper">
+        <div class="title">SALES</div>
+        <!-- connect to p_form.php file -->
+
+        <form action="sales.php" method="POST">
+            <div class="user-details">
+
+
+                <div class="input-box">
+                    <span class="details"><label for="sales_id">SALES  ID</label></span>
+                    <input type="int(20)" class="form-control" id="salesId" placeholder="Ente Sales Id" name="salesId" required />
+                </div>
+
+
+                
+
+
+                <div class="input-box">
+                    <span class="details"><label for="discounts">DISCOUNTS</label></span>
+                    <input type="int(10)" class="form-control" id="discounts" placeholder="Enter Discounts" name="discounts" required/>
+                </div>
+
+
+                <div class="input-box">
+                    <span class="details"><label for="quantity_sold">QUANTITY SOLD</label></span>
+                    <input type="int(5)" class="form-control" id="quantitySold" placeholder="Enter Quantity Sold" name="quantitySold" required/>
+                </div>
+
+
+                <div class="input-box">
+                    <span class="details"><label for="sale_date">SALE DATE</label></span>
+                    <input type="date" class="form-control" id="saleDate" placeholder="Enter Sale Date" name="saleDate" required/>
+                </div>
+
+                
+                <div class="input-box">
+                    <span class="details"><label for="price">PRICE</label></span>
+                    <input type="int(6)" class="form-control" id="price" placeholder="Enter Price" name="price" required/>
+                </div>
+
+            </div>
+            <div class="button">
+                <input type="submit" value="SUBMIT">
+            </div>
+
+            
+            
+        </form>
+        
+            
+    </div>
+</body>
+</html>

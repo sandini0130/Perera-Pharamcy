@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <title>Staff Details</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="p_style.css">
+</head>
+<body>
+    
+    <div class="wrapper">
+        <div class="title">STAFF DETAILS</div>
+        <!-- connect to p_form.php file -->
+
+        <form action="staff.php" method="POST">
+            <div class="user-details">
+
+
+                <div class="input-box">
+                    <span class="details"><label for="staff_id">STAFF ID</label></span>
+                    <input type="int(15)" class="form-control" id="staffId" placeholder="Enter Your Staff Id" name="staffId" required />
+                </div>
+
+
+                <div class="input-box">
+                    <span class ="details"><label for="staff_name">YOUR NAME</label></span>
+                    <input type="varchar(20)" class="form-control" id="staffName" placeholder="Enter Your Name" name="staffName" required/>
+                </div>
+
+
+                <div class="input-box">
+                    <span class="details"><label for="staff_role">YOUR ROLE</label></span>
+                    <input type="varchar(15)" class="form-control" id="staffRole" placeholder="Enter Your Role" name="staffRole" required/>
+                </div>
+
+
+                <div class="input-box">
+                    <span class="details"><label for="staff_email">YOUR STAFF EMAIL ADDRESS</label></span>
+                    <input type="varchar(30)" class="form-control" id="staffEmail" placeholder="Enter Your Staff Email Address" name="staffEmail" required/>
+                </div>
+
+
+                <div class="input-box">
+                    <span class="details"><label for="contact_no">CONTACT NO</label></span>
+                    <input type="int(12)" class="form-control" id="contactNo" placeholder="Enter Your Contact No" name="contactNo" required/>
+                </div>
+
+            </div>
+            <div class="button">
+                <input type="submit" value="SUBMIT">
+            </div>
+
+            
+            
+        </form>
+        
+            
+    </div>
+</body>
+</html>
